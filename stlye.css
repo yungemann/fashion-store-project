@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navber{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+    text-align: center;
+    border-bottom-right-radius: 20px;
+}
+.navber ul li{
+  list-style: none;
+  display: inline;
+  margin: 40px;
+  
+}
+.navber a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+.delivery div h1{
+     align-items: center;
+     text-align: center;
+     background-image: url(img/background.jpg);
+     color: white;
+}
+.this{
+    background-color: chocolate;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.this h1{
+    text-align: center;
+    color: white;
+    font-size: 100px;
+    margin-bottom: 20px;
+   
+}
+.this p{
+    text-align: center;
+    font-size: 28px;
+    color: white;
+}
+.Release{
+    text-align: center;
+}
+.Release h2{
+    font-size: 30px;
+    word-spacing: 10px;
+    color: brown;
+}
+.Release div{
+    align-items: end;
+    text-align: left;
+}
+.Release .details{
+    margin-left: 30px;
+    display: block;
+}
+.Release .shirt{
+    margin-left: 30px;
+    display: block;
+}
+.Release .New{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+}
+ .Sections{
+    margin-bottom: 30px;
+  
+ }
+.Sections h1{
+    color: brown;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+.Sections ul li{
+    list-style: none;
+    display: inline;
+    justify-content: space-between;
+    margin: 30px;
+    margin-top: 50px;
+}
+.Sections a{
+    text-decoration: none;
+    color: black;
+    margin-top: 50px;
+}
+.Men nav{
+    display: flex;
+}
+.Men .trouser p{
+     width: 80%;
+}
+.Men .sleeve p{
+    width: 80%;
+}
+
+.Men .shirt{
+    margin-left: -1px;
+}
+.Men h1{
+    display: block;
+    margin-bottom: 15px;
+}
+.Men .hoodie{
+    display: block;
+}
+.Men .trouser{
+     display: block;
+}
+.Men .sleeve{
+    display: block;
+}
+.Men .shirt{
+    display: block;
+}
+.Female{
+    margin-top: 30px;
+}
+.Female h1{
+    margin-bottom: 20px;
+}
+.Female nav{
+  display: flex;
+}
+.Female nav .scarf p{
+    width: 60%;
+}
+.Female nav .skirt p{
+    width: 80%;
+}
+.Female nav .jean p{
+    width: 80%;
+}
+.Female nav .top p{
+    width: 80%;
+}
+.Female nav .skirt{
+    margin-left: 1px;
+}
+.Formal nav{
+    display: flex;
+    margin: 20px;
+    justify-content: space-between;
+}
+.Formal h1{
+    margin-top: 20px;
+}
+footer div  ul li{
+    list-style: none;
+    color: white;
+    line-height: 1.5;
+
+}
+footer div a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+footer div{
+    display: block;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+footer div h4{
+    color: white;
+    margin-bottom: 20px;   
+}
+footer div .shopping{
+    margin-bottom: 5px;
+}
+footer div h4{
+    color: antiquewhite;
+    text-align: center;
+}
+@media only screen and (max-width:850px){
+   .navber ul li{
+    display: none;
+   } 
+   .this h1{
+    font-size: 50px;
+   }
+   .Release .New{
+    gap: 15px;
+    flex-direction: column;
+   }
+   .Sections ul li{
+    margin: 20px;
+   }
+   .Men nav{
+    flex-direction: column;
+   }
+   .Female nav{
+    flex-direction: column;
+   }
+   .Formal nav{
+    flex-direction: column;
+   }
+   footer{
+    flex-direction: column;
+   }
+}
